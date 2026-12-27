@@ -14,7 +14,7 @@ python3 -m venv venv
 ./venv/bin/pip install customtkinter
 
 echo "=== 3. Granting execution permission to the launcher ==="
-chmod +x "$DIR/iniciar_waydroid.sh"
+chmod +x "$DIR/start_waydroid.sh"
 
 echo "=== 4. Creating Start Menu shortcut ==="
 mkdir -p ~/.local/share/applications
@@ -24,7 +24,7 @@ Version=1.0
 Type=Application
 Name=Waydroid Manager
 Comment=Start and close Waydroid with Weston
-Exec="$DIR/iniciar_waydroid.sh"
+Exec="$DIR/start_waydroid.sh"
 Icon=waydroid
 Terminal=false
 Categories=System;Utility;
