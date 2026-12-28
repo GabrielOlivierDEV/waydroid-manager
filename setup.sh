@@ -4,6 +4,13 @@
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
 
+if ! command -v waydroid &> /dev/null; then
+    echo "WARNING: Waydroid is not installed on this system."
+    echo "Please install it first following the official guide: https://waydro.id"
+    echo "Continuing with Waydroid Manager setup..."
+    echo ""
+fi
+
 echo "=== 1. Installing system dependencies (Weston and Tkinter) ==="
 sudo apt update
 sudo apt install -y weston python3-tk python3-venv
@@ -33,4 +40,3 @@ EOF
 update-desktop-database ~/.local/share/applications/
 
 echo "=== Installation completed successfully! ==="
-
